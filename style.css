@@ -1,0 +1,20 @@
+body{
+    background-color: black;
+    color:red;
+}
+#word{
+    font-size:100px;
+    text-align: center;
+    text-shadow: 0px 0px 5px rgb(17, 0, 255), 0px -2px 5px purple;
+    transform:translateY(200px);
+}
+#word:hover{
+        animation: 5s linear 0s infinite running  myScale;
+    }
+
+    @keyframes myScale{
+        50%{transform:scale(0.5,0.5);}
+
+    }
+
+ 
